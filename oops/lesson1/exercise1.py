@@ -34,4 +34,7 @@ class BankAccount:
 account=BankAccount("Suvir",100)
 account.withdraw(10) #90
 account.deposit(50) # 140
+account2=BankAccount("Yash",200)
+account.transfer(account2,20)
 print(account)
+print(account2)
