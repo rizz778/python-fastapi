@@ -30,3 +30,8 @@ class InventoryItem:
             raise ValueError("Stock cannot be negative")
         self._stock=stock
 
+    @property
+    def total_value(self):
+
+        return self._stock*self._price
+        
