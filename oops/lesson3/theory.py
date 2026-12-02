@@ -48,3 +48,14 @@ class User:
 u1 = User("asha", 22)
 u2 = User.from_csv("suvir, 24")   # Calls __init__ via cls(...)
 print(User.count())               # 2
+
+# @staticmethod — Utility Helpers Inside a Class
+
+  # A @staticmethod takes neither self nor cls. It's just a plain helper function grouped inside the class because it logically belongs to that domain:
+
+
+class User:
+    @staticmethod
+    def is_valid_username(username):
+        return len(username.strip()) >= 3 and " " not in username.strip()
+print(User.is_valid_username("suvir"))   # True (no User object needed!)
